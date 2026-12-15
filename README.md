@@ -2,8 +2,8 @@
 
 ## Overview
 
-This is a TODO management application that allows users to create, update, and delete tasks.
-User authentication is implemented using NextAuth.js, and data is stored in PostgreSQL.
+This is a local TODO management application that allows users to create, update, and delete tasks.
+Authentication uses passkeys (WebAuthn), and data is stored in a local SQLite database.
 
 ## App URL
 
@@ -11,7 +11,7 @@ User authentication is implemented using NextAuth.js, and data is stored in Post
 
 ## Features
 
-- User authentication (Sign up / Login / Logout)
+- Passkey authentication (register / login / logout)
 - Create, update, delete TODOs
 - User-specific task management
 

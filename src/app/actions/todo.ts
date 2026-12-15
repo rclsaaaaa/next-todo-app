@@ -1,17 +1,16 @@
 'use server'
 
 import { prisma } from "@/lib/prisma"
-import { getServerSession } from "next-auth"
-import { authOptions } from "@/lib/auth"
+import { getCurrentUser } from '@/lib/auth'
 import { revalidatePath } from "next/cache"
 
 // Helper to get current user ID strictly
 async function getCurrentUserId() {
-    const session = await getServerSession(authOptions)
-    if (!session?.user?.id) {
+    const user = await getCurrentUser()
+    if (!user) {
         throw new Error("Unauthorized")
     }
-    return session.user.id
+    return user.id
 }
 
 export async function getTodos() {
