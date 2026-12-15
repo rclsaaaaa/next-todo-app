@@ -67,16 +67,11 @@ User authentication is implemented using NextAuth.js, and data is stored in Post
 
 ## Getting Started
 
-First, run the development server:
+Install the dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
