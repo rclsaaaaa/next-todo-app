@@ -45,7 +45,7 @@ export async function createTodo(formData: FormData) {
         })
         revalidatePath("/")
         return { success: true }
-    } catch (error) {
+    } catch {
         return { error: "タスクの作成に失敗しました" }
     }
 }
