@@ -71,7 +71,10 @@ Install the dependencies and start the development server:
 
 ```bash
 npm install
+npx prisma migrate dev
 npm run dev
 ```
+
+`prisma migrate dev` applies the committed database migrations to the local SQLite database. Run it again after pulling changes that add new migrations.
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
