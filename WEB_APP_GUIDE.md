@@ -176,10 +176,11 @@ sequenceDiagram
 
 ```bash
 npm install
+npx prisma migrate dev
 npm run dev
 ```
 
-その後 `http://localhost:3000` を開きます。Prismaのインストール後処理では `prisma generate` が実行され、アプリから使うDBクライアントが生成されます。現在の `schema.prisma` は `file:./dev.db` を参照するSQLite設定です。パスキーはブラウザーとRP ID・originの組み合わせに依存するため、ローカル以外で動かす場合はホスト名に合わせた設定が必要です。
+`prisma migrate dev` でコミット済みのmigrationをローカルSQLiteデータベースに適用してから、`http://localhost:3000` を開きます。Prismaのインストール後処理では `prisma generate` が実行され、アプリから使うDBクライアントが生成されます。現在の `schema.prisma` は `file:./dev.db` を参照するSQLite設定です。パスキーはブラウザーとRP ID・originの組み合わせに依存するため、ローカル以外で動かす場合はホスト名に合わせた設定が必要です。
 
 ## 10. 読むときに知っておきたい現状と注意点
 
