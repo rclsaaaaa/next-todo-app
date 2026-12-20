@@ -1,9 +1,9 @@
 name: Assign PR owner and request Codex review
 
 on:
-  pull_request_target:
+  pull_request:
     branches: [develop, main]
-    types: [opened]
+    types: [opened, synchronize]
 
 permissions:
   issues: write
@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   assign-pr:
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - name: Assign repository owner
