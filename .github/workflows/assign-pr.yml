@@ -2,7 +2,7 @@ name: Assign PR owner and request Codex review
 
 on:
   pull_request_target:
-    branches: [develop]
+    branches: [develop, main]
     types: [opened]
 
 permissions:
