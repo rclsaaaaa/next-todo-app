@@ -23,7 +23,6 @@
 - Keep code identifiers, command output, and quoted source text in their original form when needed for clarity.
 
 ## Pull request creation
-- Codexがこのリポジトリ内のブランチから `develop` または `main` 向けにPRを作成したら、既存の担当者を残して `rclsaaaaa` をAssigneeに追加する。作成後に担当者一覧を確認し、設定できなかった場合は理由を報告する。
 - Use a short title that clearly describes the change and follows the repository's existing title conventions.
 - Write the PR body in Japanese and follow `.github/pull_request_template.md` without changing its headings.
 - In the overview, explain the purpose of the PR and its main changes.
