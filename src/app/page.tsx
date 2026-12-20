@@ -1,14 +1,13 @@
-import { getServerSession } from "next-auth/next"
-import { authOptions } from "@/lib/auth"
+import { getCurrentUser } from '@/lib/auth'
 import { redirect } from "next/navigation"
 import { getTodos } from "./actions/todo"
 import { TodoItem } from "@/components/TodoItem"
 import { AddTodoForm } from "@/components/AddTodoForm"
 
 export default async function Home() {
-    const session = await getServerSession(authOptions)
+    const user = await getCurrentUser()
 
-    if (!session) {
+    if (!user) {
         redirect('/login')
     }
 
@@ -19,7 +18,7 @@ export default async function Home() {
             <div className="mb-8">
                 <h1 className="text-3xl font-bold mb-2 text-slate-800">My Tasks</h1>
                 <p className="text-slate-500">
-                    こんにちは、{session.user?.name || 'ゲスト'}さん。
+                    こんにちは、{user.displayName}さん。
                     {todos.length}個のタスクがあります。
                 </p>
             </div>
